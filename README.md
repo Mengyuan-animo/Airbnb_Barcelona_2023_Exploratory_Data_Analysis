@@ -67,8 +67,8 @@ The dataset contains **18321 entries and 18 features**, including:
   
 ### 3. Geospatial and Advanced Visualization
 - **Scatterplot**: To show the density of listings per location.
-- **Folium Heatmap**: To show the density of listings per location on the map.
-- **Folium Heatmap**: To see the price distribution per location on the map.
+- **Folium Heatmap**: To show the density of listings per location on the map. ![density_of_listing](density_of_listings.png)
+- **Folium Heatmap**: To see the price distribution per location on the map.![price_distribution](price_distribution.png)
 - **Scatterplot**: To show the correlation between number of reviews and price as per neighbourhood group.
 - **Pairplot**: To see correlations among `price`, `availability_365`, `is_licensed` and `minimum_nights`.
 - **Heatmap**: Showing correlations among numerical features.
